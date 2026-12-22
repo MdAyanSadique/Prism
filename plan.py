@@ -100,11 +100,21 @@ def grounded(question, candidate):
         return unsupported()
 
     metric = candidate.metric
-    # A plain sales amount is not an average order value.
-    if re.search(r"\b(sales|revenue)\b", q) and not re.search(
-        r"\b(avg|average|mean|per order|profits?|orders?|margin)\b", q
-    ):
-        metric = "revenue"
+    # Explicit metric names take precedence over an inconsistent model choice.
+    measures = set()
+    remainder = re.sub(r"\baverage order value\b", "", q)
+    if remainder != q:
+        measures.add("average order value")
+    if re.search(r"\bprofits?\b", remainder):
+        measures.add("profit")
+    if re.search(r"\b(revenue|sales)\b", remainder):
+        measures.add("revenue")
+    if re.search(r"\borders\b", remainder):
+        measures.add("orders")
+    if len(measures) > 1:
+        return unsupported()
+    if measures and not re.search(r"\b(avg|average|mean|margin|per order)\b", remainder):
+        metric = next(iter(measures))
     return Plan(
         metric=metric,
         group=group,
@@ -158,6 +168,39 @@ def explicit_total(question):
     )
 
 
+def explicit_aggregate(question):
+    """Use a rule only if the whole request fits a known aggregate grammar."""
+    q = " ".join(question.lower().split()).rstrip("?.")
+    metric = r"(revenue|sales|profit|orders|average order value)"
+    rank = re.fullmatch(
+        r"(?:(?:show(?: me)?|rank|list|give me) )?(?:the )?top "
+        r"([1-9]|1[0-2]) (categories|category|regions?) by " + metric
+        + r"(?: in (?:the )?(north|south|east|west))?", q
+    )
+    if rank:
+        n, dimension, measure, region = rank.groups()
+        group = "region" if dimension.startswith("region") else "category"
+        if group == "region" and region:
+            return unsupported()
+        return Plan(metric="revenue" if measure == "sales" else measure,
+                    group=group, region=region.title() if region else "all",
+                    category="all", month="all", limit=int(n))
+
+    # Reuse the complete filter parser on the remaining text. Require at
+    # least two named filters, as for explicit_total. Never drop clauses.
+    grouped = re.fullmatch(
+        r"((?:(?:show(?: me)?|give me|calculate|report) )?)"
+        + metric + r" by (month|category|region)( .+)", q
+    )
+    if grouped:
+        _, measure, dimension, tail = grouped.groups()
+        total = explicit_total(measure + tail)
+        if total is not None and total.metric != "unsupported":
+            return Plan.model_validate(total.model_dump() | {"group": dimension})
+        return total
+    return explicit_total(question)
+
+
 def interpret(question, engine, trace=None):
     if trace is None:
         trace = {}
@@ -182,8 +225,8 @@ def interpret(question, engine, trace=None):
         )
     if any(y != "2025" for y in re.findall(r"\b\d{4}\b", question)):
         return unsupported()
-    # Hybrid mode: precise totals use a deterministic plan before model inference.
-    exact = explicit_total(question)
+    # Hybrid mode: explicit aggregates use a deterministic plan before model inference.
+    exact = explicit_aggregate(question)
     if exact is not None:
         return exact
     trace["route"] = "ollama"

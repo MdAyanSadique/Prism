@@ -1,5 +1,7 @@
 # Prism | Auditable retail analytics
 
+**Version 2.1** adds explicit ranking and grouped-filter handling. The recorded results below belong to 2.0. A fresh live evaluation is pending.
+
 Ask a question about 12,000 synthetic orders. Inspect the filters, bound SQL parameters, joins, planner route and timing behind the answer. The demo uses FastAPI, PostgreSQL, Redis, React, SQLGlot and optional local inference via Ollama.
 
 **Example** · What was the total revenue from Electronics in the West during March 2025?
