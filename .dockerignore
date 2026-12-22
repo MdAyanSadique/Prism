@@ -10,3 +10,9 @@ web/node_modules
 web/dist
 evidence
 *-local.json
+
+.git
+.env.*
+docs/
+*.key
+*.pem

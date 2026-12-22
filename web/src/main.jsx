@@ -14,6 +14,7 @@ import {
   Download,
 } from "lucide-react";
 import "./style.css";
+import Trend from "./Trend";
 
 const routes = {
   examples: "Fixed phrase",
@@ -147,7 +148,7 @@ function Workspace({ user, exit }) {
           <ShieldCheck />
           {user.role}
         </span>
-        <button title="Sign out" onClick={exit}>
+        <button aria-label="Sign out" title="Sign out" onClick={exit}>
           <LogOut />
         </button>
       </header>
@@ -172,6 +173,7 @@ function Workspace({ user, exit }) {
               <input
                 required
                 maxLength="400"
+                placeholder="Ask about orders, revenue or profit"
                 aria-label="Question"
                 disabled={busy}
                 value={question}
@@ -252,7 +254,7 @@ function Result({ a }) {
   const max = Math.max(...data.map((x) => x[1]), 1);
   const csv = [[p.group, p.metric], ...data].map((r) => r.join(",")).join("\n");
   return (
-    <section>
+    <section className="result">
       <div className="line">
         <h2>
           {p.metric}
@@ -262,6 +264,7 @@ function Result({ a }) {
           {["Chart", "Table", "SQL", "Trace"].map((t) => (
             <button
               key={t}
+              aria-pressed={view === t}
               className={view === t ? "active" : ""}
               onClick={() => show(t)}
             >
@@ -279,10 +282,7 @@ function Result({ a }) {
         {p.group === "total" ? "Single total" : "Up to " + p.limit + " rows"}
       </p>
       {view === "Trace" ? (
-        <Trace
-          event={e}
-          sql={a.sql}
-        />
+        <Trace event={e} sql={a.sql} />
       ) : view === "SQL" ? (
         <pre>
           {a.sql.replace(
@@ -312,6 +312,13 @@ function Result({ a }) {
         </table>
       ) : p.group === "total" ? (
         <div className="big">{fmt(data[0][1])}</div>
+      ) : p.group === "month" && data.length > 1 ? (
+        <Trend
+          key={JSON.stringify(data)}
+          data={data}
+          metric={p.metric}
+          fmt={fmt}
+        />
       ) : (
         <div className="bars">
           {data.map(([k, v]) => (
@@ -336,7 +343,7 @@ function Result({ a }) {
           download="prism.csv"
         >
           <Download />
-          CSV
+          Export CSV
         </a>
       </footer>
     </section>
@@ -354,7 +361,7 @@ function Trace({ event: e, sql }) {
     [
       "02",
       "Validate query",
-      e.role + " · read-only · " + joins + (joins===1?" join":" joins"),
+      e.role + " · read-only · " + joins + (joins === 1 ? " join" : " joins"),
       "SQLGlot",
     ],
     [

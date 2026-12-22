@@ -1,18 +1,28 @@
-# Prism | Auditable retail analytics
+# Prism
 
-**Version 2.1** adds explicit ranking and grouped-filter handling. The recorded results below belong to 2.0. A fresh live evaluation is pending.
+[![Verify and package](https://github.com/MdAyanSadique/Prism/actions/workflows/check.yml/badge.svg)](https://github.com/MdAyanSadique/Prism/actions/workflows/check.yml)
 
-Ask a question about 12,000 synthetic orders. Inspect the filters, bound SQL parameters, joins, planner route and timing behind the answer. The demo uses FastAPI, PostgreSQL, Redis, React, SQLGlot and optional local inference via Ollama.
+Ask a sales question in plain English, then inspect the SQL and see how Prism calculated the answer. The demo runs locally on **12,000 synthetic orders** with separate Analyst and Finance permissions.
 
-**Example** · What was the total revenue from Electronics in the West during March 2025?
+**FastAPI · PostgreSQL · Redis · React · SQLGlot · Ollama**
 
-The reference dataset returns **₹1,17,298**. Trace shows local rules, two joins and a database cost estimate on a cache miss. Repeating the question within two minutes should skip PostgreSQL. An analyst requesting profit receives a denial.
+![Monthly revenue dashboard with an interactive trend, peak month and month-over-month change](docs/dashboard.png)
 
-## Run alongside the first Prism prototype
+## Follow a query from question to result
 
-Use a new folder, Python 3.11 or 3.12 and Docker Desktop with Linux containers. Run in the directory containing compose.yaml. The Compose project name is prismlab. It uses port 8010 and separate volumes. Keep your original folder and secrets untouched.
+> What was the total revenue from Electronics in the West during March 2025?
+
+Prism returns **₹1,17,298** for the demo data. This query uses two joins and three bound filters. The Trace tab shows that local rules handled the request in Hybrid mode. Run it twice within two minutes to see Redis skip the second database call.
+
+![Query trace showing the planner, read permissions, Redis result and PostgreSQL cost](docs/trace.png)
+
+## Quick start
+
+Install Git, Python 3.11 or 3.12 and Docker Desktop with Linux containers. The Compose project uses port 8010 and volumes named for prismlab.
 
 ```powershell
+git clone https://github.com/MdAyanSadique/Prism.git
+cd Prism
 python setup_demo.py
 docker compose up -d --build --wait
 docker compose ps
@@ -20,7 +30,7 @@ docker compose ps
 
 Save the two printed keys privately. Setup creates .env once and deliberately refuses to overwrite it. Open http://localhost:8010 and paste only the Analyst key. API documentation lives at /docs. The Examples dropdown works offline after the build. Try **Orders by category in North** and inspect SQL and Trace. Sign out and try **Profit by region** under each role.
 
-For full Hybrid mode, start the model server and pull the weights. The separate volume means this may download about 1.9 GB again. The original installation can stay stopped to save memory.
+For full Hybrid mode, start the model server and pull the weights. The separate volume means this may download about 1.9 GB again.
 
 ```powershell
 docker compose --profile ai up -d
@@ -56,6 +66,8 @@ flowchart TD
 - **Observability.** POST /api/query takes question and engine (examples or ollama). GET /api/me identifies the role. GET /api/activity returns the latest 100 attempts for that role. Trace distinguishes requested mode from actual planner, including rule corrections. Total server time excludes final logging. Requests rejected before the handler do not appear in Activity.
 
 ## Reproduce the measurements
+
+The live score below covers the **2.0 hybrid pipeline**, including rule-based corrections on a templated dataset. Version 2.1 changed ranking and grouped-filter handling. Its live score has yet to be measured.
 
 Run against this disposable demo only. The tests below use Redis database 15. Benchmark commands write JSON to standard output and progress to standard error.
 
