@@ -1,0 +1,17 @@
+.env
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+*-local.json
+
+.env.*
+plan_backup*.py
+plan_v*.py
+hybrid-*.json
+*.log
+*.pem
+*.key

@@ -1,0 +1,28 @@
+name: Verify and package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 setup_demo.py > /dev/null
+      - run: docker compose up -d --build --wait
+      - run: docker compose exec -T api python -m pytest -q -p no:cacheprovider
+      - run: docker compose exec -T api python benchmark.py > compiler.json
+      - run: docker compose exec -T api python cache_bench.py > cache.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-results
+          path: "*.json"
+      - run: curl -fsS http://127.0.0.1:8010/ | grep -q 'Prism'
+      - if: startsWith(github.ref, 'refs/tags/v')
+        run: docker save $(docker compose images -q api) | gzip > prism-image.tar.gz
+      - uses: actions/upload-artifact@v4
+        if: startsWith(github.ref, 'refs/tags/v')
+        with:
+          name: prism-image
+          path: prism-image.tar.gz
+      - if: always()
+        run: docker compose down -v

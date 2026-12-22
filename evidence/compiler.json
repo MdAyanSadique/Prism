@@ -1,0 +1,2401 @@
+{
+  "summary": {
+    "mode": "compiler only",
+    "model": null,
+    "routes": {
+      "reference": 108
+    },
+    "errors": 0,
+    "successful_execution_timing": {
+      "n": 108,
+      "median_ms": 20.017,
+      "p95_ms": 56.832
+    },
+    "supported": {
+      "passed": 108,
+      "total": 108
+    },
+    "rejections": {
+      "passed": 0,
+      "total": 0
+    }
+  },
+  "cases": [
+    {
+      "prompt": "Show me revenue.",
+      "expected": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 21.453,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate revenue for East.",
+      "expected": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 16.72,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report revenue in April 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 33.085,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me revenue for Home.",
+      "expected": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 13.061,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was revenue for Apparel in North?",
+      "expected": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 11.931,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show revenue in South for Books during October 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 36.594,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me revenue by month.",
+      "expected": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 36.57,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate revenue by month for East.",
+      "expected": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 16.785,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report revenue by month in April 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 12.875,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me revenue by month for Home.",
+      "expected": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 10.745,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was revenue by month for Apparel in North?",
+      "expected": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 15.254,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show revenue by month in South for Books during October 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 11.273,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me revenue by category.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 21.854,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate revenue by category for East.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 16.376,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report revenue by category in April 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 34.659,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me revenue by category for Home.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 18.297,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was revenue by category for Apparel in North?",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 12.2,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show revenue by category in South for Books during October 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 11.45,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me revenue by region.",
+      "expected": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 14.345,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate revenue by region for East.",
+      "expected": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 14.432,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report revenue by region in April 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 14.259,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me revenue by region for Home.",
+      "expected": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 14.956,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was revenue by region for Apparel in North?",
+      "expected": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 17.492,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show revenue by region in South for Books during October 2025.",
+      "expected": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 16.641,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 1 categories by revenue in West.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "execution_ms": 22.577,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 2 categories by revenue in West.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "execution_ms": 20.612,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 3 categories by revenue in West.",
+      "expected": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "passed": true,
+      "actual": {
+        "metric": "revenue",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "execution_ms": 30.576,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me orders.",
+      "expected": {
+        "metric": "orders",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 12.743,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate orders for East.",
+      "expected": {
+        "metric": "orders",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 76.307,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report orders in April 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 19.101,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me orders for Home.",
+      "expected": {
+        "metric": "orders",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 11.646,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was orders for Apparel in North?",
+      "expected": {
+        "metric": "orders",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 33.507,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show orders in South for Books during October 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 20.167,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me orders by month.",
+      "expected": {
+        "metric": "orders",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 17.309,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate orders by month for East.",
+      "expected": {
+        "metric": "orders",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 19.892,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report orders by month in April 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 31.396,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me orders by month for Home.",
+      "expected": {
+        "metric": "orders",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 32.542,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was orders by month for Apparel in North?",
+      "expected": {
+        "metric": "orders",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 14.706,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show orders by month in South for Books during October 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 8.978,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me orders by category.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 17.309,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate orders by category for East.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 14.479,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report orders by category in April 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 9.49,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me orders by category for Home.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 15.398,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was orders by category for Apparel in North?",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 11.855,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show orders by category in South for Books during October 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 10.98,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me orders by region.",
+      "expected": {
+        "metric": "orders",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 19.953,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate orders by region for East.",
+      "expected": {
+        "metric": "orders",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 15.288,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report orders by region in April 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 18.252,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me orders by region for Home.",
+      "expected": {
+        "metric": "orders",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 19.562,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was orders by region for Apparel in North?",
+      "expected": {
+        "metric": "orders",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 29.142,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show orders by region in South for Books during October 2025.",
+      "expected": {
+        "metric": "orders",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 20.195,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 1 categories by orders in West.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "execution_ms": 17.192,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 2 categories by orders in West.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "execution_ms": 42.426,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 3 categories by orders in West.",
+      "expected": {
+        "metric": "orders",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "passed": true,
+      "actual": {
+        "metric": "orders",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "execution_ms": 56.832,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me profit.",
+      "expected": {
+        "metric": "profit",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 17.341,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate profit for East.",
+      "expected": {
+        "metric": "profit",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 27.601,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report profit in April 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 10.933,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me profit for Home.",
+      "expected": {
+        "metric": "profit",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 13.619,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was profit for Apparel in North?",
+      "expected": {
+        "metric": "profit",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 30.996,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show profit in South for Books during October 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 32.404,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me profit by month.",
+      "expected": {
+        "metric": "profit",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 15.321,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate profit by month for East.",
+      "expected": {
+        "metric": "profit",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 46.9,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report profit by month in April 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 15.511,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me profit by month for Home.",
+      "expected": {
+        "metric": "profit",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 20.556,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was profit by month for Apparel in North?",
+      "expected": {
+        "metric": "profit",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 29.034,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show profit by month in South for Books during October 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 34.981,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me profit by category.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 25.263,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate profit by category for East.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 20.385,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report profit by category in April 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 18.088,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me profit by category for Home.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 45.326,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was profit by category for Apparel in North?",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 28.307,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show profit by category in South for Books during October 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 12.966,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me profit by region.",
+      "expected": {
+        "metric": "profit",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 19.865,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate profit by region for East.",
+      "expected": {
+        "metric": "profit",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 23.448,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report profit by region in April 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 15.356,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me profit by region for Home.",
+      "expected": {
+        "metric": "profit",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 22.68,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was profit by region for Apparel in North?",
+      "expected": {
+        "metric": "profit",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 18.947,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show profit by region in South for Books during October 2025.",
+      "expected": {
+        "metric": "profit",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 37.406,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 1 categories by profit in West.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "execution_ms": 34.565,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 2 categories by profit in West.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "execution_ms": 35.975,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 3 categories by profit in West.",
+      "expected": {
+        "metric": "profit",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "passed": true,
+      "actual": {
+        "metric": "profit",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "execution_ms": 37.324,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me average order value.",
+      "expected": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 24.755,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate average order value for East.",
+      "expected": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 51.924,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report average order value in April 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 20.898,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me average order value for Home.",
+      "expected": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 29.713,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was average order value for Apparel in North?",
+      "expected": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 18.282,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show average order value in South for Books during October 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "total",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 14.857,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me average order value by month.",
+      "expected": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 26.34,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate average order value by month for East.",
+      "expected": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 20.08,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report average order value by month in April 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 11.595,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me average order value by month for Home.",
+      "expected": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 24.98,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was average order value by month for Apparel in North?",
+      "expected": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 26.696,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show average order value by month in South for Books during October 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "month",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 9.624,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me average order value by category.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 24.923,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate average order value by category for East.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 73.373,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report average order value by category in April 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 23.64,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me average order value by category for Home.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 146.074,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was average order value by category for Apparel in North?",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 21.792,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show average order value by category in South for Books during October 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 20.759,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show me average order value by region.",
+      "expected": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 72.521,
+      "answer_match": true
+    },
+    {
+      "prompt": "Calculate average order value by region for East.",
+      "expected": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "East",
+        "category": "all",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 30.868,
+      "answer_match": true
+    },
+    {
+      "prompt": "Report average order value by region in April 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "all",
+        "category": "all",
+        "month": "2025-04",
+        "limit": 12
+      },
+      "execution_ms": 90.865,
+      "answer_match": true
+    },
+    {
+      "prompt": "Give me average order value by region for Home.",
+      "expected": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "all",
+        "category": "Home",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 18.943,
+      "answer_match": true
+    },
+    {
+      "prompt": "What was average order value by region for Apparel in North?",
+      "expected": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "North",
+        "category": "Apparel",
+        "month": "all",
+        "limit": 12
+      },
+      "execution_ms": 21.076,
+      "answer_match": true
+    },
+    {
+      "prompt": "Show average order value by region in South for Books during October 2025.",
+      "expected": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "region",
+        "region": "South",
+        "category": "Books",
+        "month": "2025-10",
+        "limit": 12
+      },
+      "execution_ms": 18.903,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 1 categories by average order value in West.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 1
+      },
+      "execution_ms": 15.219,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 2 categories by average order value in West.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 2
+      },
+      "execution_ms": 12.676,
+      "answer_match": true
+    },
+    {
+      "prompt": "Rank the top 3 categories by average order value in West.",
+      "expected": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "passed": true,
+      "actual": {
+        "metric": "average order value",
+        "group": "category",
+        "region": "West",
+        "category": "all",
+        "month": "all",
+        "limit": 3
+      },
+      "execution_ms": 24.221,
+      "answer_match": true
+    }
+  ]
+}

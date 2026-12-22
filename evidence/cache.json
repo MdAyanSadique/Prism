@@ -1,0 +1,160 @@
+{
+  "summary": {
+    "executed": {
+      "n": 24,
+      "median_ms": 51.695,
+      "p95_ms": 136.999
+    },
+    "cached": {
+      "n": 24,
+      "median_ms": 19.342,
+      "p95_ms": 42.237
+    }
+  },
+  "pairs": [
+    {
+      "role": "analyst",
+      "question": "Revenue",
+      "executed": 136.999,
+      "cached": 15.359
+    },
+    {
+      "role": "analyst",
+      "question": "Revenue by month",
+      "executed": 36.568,
+      "cached": 6.184
+    },
+    {
+      "role": "analyst",
+      "question": "Revenue by category in North",
+      "executed": 61.269,
+      "cached": 19.493
+    },
+    {
+      "role": "analyst",
+      "question": "Revenue by region",
+      "executed": 85.032,
+      "cached": 24.637
+    },
+    {
+      "role": "analyst",
+      "question": "Orders",
+      "executed": 21.552,
+      "cached": 16.875
+    },
+    {
+      "role": "analyst",
+      "question": "Orders by month",
+      "executed": 50.781,
+      "cached": 42.237
+    },
+    {
+      "role": "analyst",
+      "question": "Orders by category in North",
+      "executed": 87.137,
+      "cached": 19.191
+    },
+    {
+      "role": "analyst",
+      "question": "Orders by region",
+      "executed": 75.567,
+      "cached": 29.816
+    },
+    {
+      "role": "analyst",
+      "question": "Average order value",
+      "executed": 52.609,
+      "cached": 9.876
+    },
+    {
+      "role": "analyst",
+      "question": "Average order value by month",
+      "executed": 33.516,
+      "cached": 8.34
+    },
+    {
+      "role": "analyst",
+      "question": "Average order value by category in North",
+      "executed": 47.828,
+      "cached": 32.296
+    },
+    {
+      "role": "analyst",
+      "question": "Average order value by region",
+      "executed": 75.082,
+      "cached": 26.58
+    },
+    {
+      "role": "finance",
+      "question": "Revenue",
+      "executed": 50.264,
+      "cached": 58.703
+    },
+    {
+      "role": "finance",
+      "question": "Revenue by month",
+      "executed": 42.039,
+      "cached": 9.872
+    },
+    {
+      "role": "finance",
+      "question": "Revenue by category in North",
+      "executed": 39.992,
+      "cached": 12.285
+    },
+    {
+      "role": "finance",
+      "question": "Revenue by region",
+      "executed": 49.199,
+      "cached": 13.724
+    },
+    {
+      "role": "finance",
+      "question": "Orders",
+      "executed": 34.947,
+      "cached": 24.703
+    },
+    {
+      "role": "finance",
+      "question": "Orders by month",
+      "executed": 47.072,
+      "cached": 15.846
+    },
+    {
+      "role": "finance",
+      "question": "Orders by category in North",
+      "executed": 176.313,
+      "cached": 26.114
+    },
+    {
+      "role": "finance",
+      "question": "Orders by region",
+      "executed": 96.054,
+      "cached": 32.585
+    },
+    {
+      "role": "finance",
+      "question": "Average order value",
+      "executed": 44.847,
+      "cached": 19.111
+    },
+    {
+      "role": "finance",
+      "question": "Average order value by month",
+      "executed": 63.247,
+      "cached": 39.905
+    },
+    {
+      "role": "finance",
+      "question": "Average order value by category in North",
+      "executed": 53.429,
+      "cached": 32.886
+    },
+    {
+      "role": "finance",
+      "question": "Average order value by region",
+      "executed": 56.256,
+      "cached": 15.684
+    }
+  ]
+}

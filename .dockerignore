@@ -1,0 +1,12 @@
+.env
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+web/node_modules
+web/dist
+evidence
+*-local.json

@@ -1,0 +1,54 @@
+name: prismlab
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run setup_demo.py}
+      POSTGRES_DB: prism
+      ANALYST_DB: ${ANALYST_DB:?Missing password}
+      FINANCE_DB: ${FINANCE_DB:?Missing password}
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h","127.0.0.1","-U","postgres","-d","prism"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  cache:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - cachedata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli","ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8010:8000"
+    environment:
+      PGHOST: db
+      ANALYST_DB: ${ANALYST_DB:?Missing password}
+      FINANCE_DB: ${FINANCE_DB:?Missing password}
+      ANALYST_TOKEN: ${ANALYST_TOKEN:?Missing key}
+      FINANCE_TOKEN: ${FINANCE_TOKEN:?Missing key}
+      REDIS_URL: redis://cache:6379/0
+      OLLAMA_URL: http://ollama:11434
+      MODEL: qwen2.5:3b
+    depends_on:
+      db:
+        condition: service_healthy
+      cache:
+        condition: service_healthy
+  ollama:
+    profiles: ["ai"]
+    image: ollama/ollama:latest
+    volumes:
+      - models:/root/.ollama
+volumes:
+  dbdata:
+  cachedata:
+  models:
